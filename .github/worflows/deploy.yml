@@ -6,7 +6,7 @@ on:
       - main
 
 env:
-  PROJECT_NAME: hangman
+  PROJECT_NAME: meme_generator
 
 jobs:
   deploy:
